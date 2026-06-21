@@ -1,0 +1,8 @@
+allowBuilds:
+  bigint-buffer: set this to true or false
+  bufferutil: true
+  esbuild: set this to true or false
+  keccak: true
+  sharp: true
+  unrs-resolver: true
+  utf-8-validate: true

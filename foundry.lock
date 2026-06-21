@@ -1,0 +1,20 @@
+{
+  "lib/fhevm": {
+    "tag": {
+      "name": "v0.13.0",
+      "rev": "129333b9d82161407541d6932e10a49703a5abe9"
+    }
+  },
+  "lib/fhevm-contracts": {
+    "tag": {
+      "name": "v0.2.4",
+      "rev": "8e43f914a4515b6f3c5c7e48074c951f54635e10"
+    }
+  },
+  "lib/forge-std": {
+    "tag": {
+      "name": "v1.16.1",
+      "rev": "620536fa5277db4e3fd46772d5cbc1ea0696fb43"
+    }
+  }
+}

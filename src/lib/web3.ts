@@ -1,9 +1,16 @@
 import { getDefaultConfig } from "@rainbow-me/rainbowkit"
-import { mainnet, sepolia, base, baseSepolia } from "wagmi/chains"
+import { sepolia } from "wagmi/chains"
+
+const projectId = process.env.NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID
+if (!projectId) {
+  throw new Error(
+    "NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID is required. Set it in .env.local",
+  )
+}
 
 export const config = getDefaultConfig({
-  appName: "Boilerplate",
-  projectId: process.env.NEXT_PUBLIC_WALLET_CONNECT_PROJECT_ID || "",
-  chains: [mainnet, sepolia, base, baseSepolia],
+  appName: "Drovis",
+  projectId,
+  chains: [sepolia],
   ssr: true,
 })

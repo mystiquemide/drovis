@@ -1,26 +1,49 @@
 import { Card, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
-import { Zap, Shield, Database, Cpu } from "lucide-react"
+import { Lock, FileCheck, Layers, EyeOff } from "lucide-react"
 
 const items = [
-  { icon: Zap, title: "AI Ready", description: "OpenAI and Anthropic SDKs pre-wired with streaming endpoints." },
-  { icon: Shield, title: "Auth Built In", description: "NextAuth with GitHub and Google providers. JWT sessions." },
-  { icon: Database, title: "Database Included", description: "Prisma with SQLite. Swap to Postgres in one line." },
-  { icon: Cpu, title: "Deploy Instantly", description: "Vercel and Railway configs. Push to GitHub and go live." },
+  {
+    icon: Lock,
+    title: "FHE Encryption",
+    description:
+      "Every allocation is encrypted onchain via Zama fhEVM. Amounts are ciphertext — invisible to block explorers and frontrunners.",
+  },
+  {
+    icon: FileCheck,
+    title: "EIP-712 Signed Claims",
+    description:
+      "Recipients authenticate with an admin-signed EIP-712 authorization. No one can claim someone else's allocation.",
+  },
+  {
+    icon: Layers,
+    title: "TokenOps SDK",
+    description:
+      "Built on the OpenZeppelin-audited TokenOps ConfidentialAirdrop factory. Pre-deployed on Sepolia — no custom contracts needed.",
+  },
+  {
+    icon: EyeOff,
+    title: "Complete Privacy",
+    description:
+      "Recipient addresses, allocation sizes, and claim status are all confidential. Only the admin and the recipient know the details.",
+  },
 ]
 
 export function Features() {
   return (
     <section className="py-20 px-4">
       <div className="mx-auto max-w-6xl">
-        <h2 className="text-3xl font-bold text-white text-center">Everything You Need</h2>
+        <h2 className="text-3xl font-bold text-white text-center">
+          How It Works
+        </h2>
         <p className="mt-4 text-gray-400 text-center max-w-xl mx-auto">
-          Stop wiring auth and databases from scratch. Start with the boring stuff done.
+          A confidential airdrop platform that keeps your token distribution
+          private from creation to claim.
         </p>
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {items.map((item) => (
             <Card key={item.title}>
               <CardHeader>
-                <item.icon className="h-8 w-8 text-white mb-3" />
+                <item.icon className="h-8 w-8 text-violet-400 mb-3" />
                 <CardTitle>{item.title}</CardTitle>
                 <CardDescription>{item.description}</CardDescription>
               </CardHeader>

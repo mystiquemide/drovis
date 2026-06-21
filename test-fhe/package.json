@@ -1,0 +1,9 @@
+{
+  "name": "drovis-fhe-test",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "ethers": "^6.15.0",
+    "fhevmjs": "^0.6.2"
+  }
+}

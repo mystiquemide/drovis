@@ -1,0 +1,12 @@
+[submodule "lib/fhevm"]
+	path = lib/fhevm
+	url = https://github.com/zama-ai/fhevm
+[submodule "lib/forge-std"]
+	path = lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "lib/fhevm-contracts"]
+	path = lib/fhevm-contracts
+	url = https://github.com/zama-ai/fhevm-contracts
+[submodule "lib/forge-fhevm"]
+	path = lib/forge-fhevm
+	url = https://github.com/zama-ai/forge-fhevm

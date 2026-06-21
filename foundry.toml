@@ -1,0 +1,19 @@
+[profile.default]
+src = "contracts"
+out = "out"
+test = "test"
+solc = "0.8.27"
+evm_version = "cancun"
+libs = ["lib"]
+
+remappings = [
+    "@fhevm/host-contracts/=lib/forge-fhevm/src/fhevm-host/",
+    "@fhevm/solidity/=lib/forge-fhevm/dependencies/@fhevm-solidity-0.11.1/",
+    "fhevm/=lib/fhevm/library-solidity/",
+    "encrypted-types/=lib/encrypted-types/",
+    "forge-fhevm/=lib/forge-fhevm/src/",
+    "@openzeppelin/contracts/=lib/forge-fhevm/dependencies/@openzeppelin-contracts-5.1.0/",
+    "@openzeppelin/confidential-contracts/=lib/forge-fhevm/dependencies/@openzeppelin-confidential-contracts-7ac7cee/contracts/",
+    "@openzeppelin/contracts-upgradeable/=lib/forge-fhevm/dependencies/@openzeppelin-contracts-upgradeable-5.1.0/",
+    "forge-std/=lib/forge-std/src/"
+]
